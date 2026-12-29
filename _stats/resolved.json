@@ -1,0 +1,8 @@
+{
+  "django__django-12155": true,
+  "django__django-17029": true,
+  "pydata__xarray-7393": true,
+  "pytest-dev__pytest-7982": true,
+  "sympy__sympy-15809": true,
+  "sympy__sympy-24213": true
+}
